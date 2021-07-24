@@ -10,6 +10,6 @@
 
 **Help/About**
 * [[Common Errors]]
-* [Support Request](https://github.com/bwp91/homebridge-platform-wemo/issues/new/choose)
-* [Changelog](https://github.com/bwp91/homebridge-platform-wemo/blob/latest/CHANGELOG.md)
+* [Support Request](https://github.com/bwp91/homebridge-wemo/issues/new/choose)
+* [Changelog](https://github.com/bwp91/homebridge-wemo/blob/latest/CHANGELOG.md)
 * [About Me](https://github.com/sponsors/bwp91)
