@@ -42,7 +42,7 @@ This setting defines how the plugin finds your devices.
 <td><code>pollingInterval</code></td>
 <td align="center"><code>int</code></td>
 <td align="center"><code>30</code></td>
-<td>An interval (in seconds) in which the plugin will request status updates for devices that don't support UPnP or have it manually disabled. Must be <code>30</code> or more.</td>
+<td>An interval (in seconds) in which the plugin will request status updates for devices that don't support UPnP or have it manually disabled. Must be <code>15</code> or more.</td>
 </tr>
 <tr>
 <td><code>disableUPNP</code></td>
