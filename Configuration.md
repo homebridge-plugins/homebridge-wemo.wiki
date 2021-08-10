@@ -21,21 +21,34 @@ Add the following to your configuration file in the appropriate place. The follo
 </thead>
 <tr>
 <td><code>mode</code></td>
-<td align="center"><code>string</code></td>
+<td align="center"><code>str</code></td>
 <td align="center"><code>"auto"</code></td>
 <td>
 
 This setting defines how the plugin finds your devices.
-* <code>"auto"</code> - the plugin will auto-discover devices and configure manual devices
-* <code>"manual"</code> - the plugin will only configure manual devices
+* <code>"auto"</code> - the plugin will discover all devices and manual devices
+* <code>"semi"</code> - the plugin will discover configured devices and manual devices
+* <code>"manual"</code> - the plugin will discover manual devices
 
 </td>
 </tr>
 <tr>
 <td><code>discoveryInterval</code></td>
-<td align="center"><code>integer</code></td>
+<td align="center"><code>int</code></td>
 <td align="center"><code>30</code></td>
-<td>An interval (in seconds) in which the plugin will initally find and continually check device connections. Must be <code>15</code> or more.</td>
+<td>An interval (in seconds) in which the plugin will broadcast on your network to initally find devices and repair connection errors. Must be <code>15</code> or more.</td>
+</tr>
+<tr>
+<td><code>pollingInterval</code></td>
+<td align="center"><code>int</code></td>
+<td align="center"><code>30</code></td>
+<td>An interval (in seconds) in which the plugin will request status updates for devices that don't support UPnP or have it manually disabled. Must be <code>30</code> or more.</td>
+</tr>
+<tr>
+<td><code>disableUPNP</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Global disable option for UPnP. HTTP polling will be used instead. This can also be overridden per accessory later in the config.</td>
 </tr>
 <tr>
 <td><code>wemoClient</code></td>
@@ -94,7 +107,7 @@ Where:
 </tr>
 <tr>
 <td><code>removeByName</code></td>
-<td align="center"><code>string</code></td>
+<td align="center"><code>str</code></td>
 <td align="center"><code>""</code></td>
 <td>Define an accessory by Homebridge name to remove from the cache. For example <code>"My Lights"</code>. This can be useful for removing orphan accessories that you no longer have access to.</td>
 </tr>
