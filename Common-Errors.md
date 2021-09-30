@@ -19,7 +19,7 @@ Entries in the log may be displayed as:
 
 * `[Device] reported error and will retry connection within 30s [connect EHOSTUNREACH 192.168.1.2:49153].`
 
-This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the device cannot be found. The IP of the device may have changed. Homebridge will continue to log the `awaiting (re)connection` message until the device is found again. 
+This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the device cannot be found. The IP of the device may have changed.
 
 To resolve:
 
@@ -32,7 +32,7 @@ Entries in the log may be displayed as:
 
 * `[Device] reported error and will retry connection within 30s [connect ECONNREFUSED 192.168.1.2:49154].`
 
-This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the necessary port has changed. Homebridge will continue to log the `awaiting (re)connection` message until the connection is successful again.
+This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the necessary port has changed.
 
 * Verify you are using the correct port for each device if your devices are manually configured in the settings
 * Try restarting Homebridge in case the necessary port has changed
