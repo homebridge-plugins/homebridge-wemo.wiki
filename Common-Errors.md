@@ -36,3 +36,10 @@ This error can appear when the plugin tries to renew the connection (UPNP subscr
 
 * Verify you are using the correct port for each device if your devices are manually configured in the settings
 * Try restarting Homebridge in case the necessary port has changed
+
+## Numerical Errors
+
+<table>
+<tr><td align="center">400</td><td>UPnP connection not valid with devices in a different subnet to Homebridge</td></tr>
+<tr><td align="center">412</td><td>UPnP resubscribe attempt after timeout has elapsed</td></tr>
+</table>
