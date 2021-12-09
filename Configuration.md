@@ -217,6 +217,32 @@ Example:
 </td>
 </tr>
 <tr>
+<td><code>wemoLinks</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your Wemo Link hubs.
+* `label` - This setting has no effect except to help identify this device
+* `serialNumber` - Serial number of the link
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
+* `manualIP` - If the plugin cannot discover this device you can specify its IP and the plugin will try to determine the correct port. You can also specify a full address to specify both the IP and the port, e.g. <code>http://192.168.1.1:49153/setup.xml</code>
+
+Example:
+
+```json
+"wemoLinks": [
+   {
+      "label": "Wemo Link",
+      "serialNumber": "22************",
+      "manualIP": "192.168.1.18"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
 <td><code>wemoMotions</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
