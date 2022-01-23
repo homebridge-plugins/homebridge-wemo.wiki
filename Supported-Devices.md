@@ -15,8 +15,4 @@ The following devices are supported by this plugin. The external links are for i
 - Wemo (Holmes) Humidifier [➚](https://www.techhive.com/article/2844946/review-wemo-enabled-holmes-smart-humidifier-is-the-go-to-gadget-for-flu-season.html)
 - Wemo (Holmes) Air Purifier [➚](https://www.belkin.com/us/support-article?articleNum=119228)
 - Wemo (Crock-Pot) Slow Cooker [➚](https://www.amazon.com/Crock-Pot-SCCPWM600-V2-6-Quart-WeMo-Enabled-Stainless/dp/B00IPEO02C)
-
-### Unsupported
-> If you own one of the below do let me know and I can look into supporting it.
-
 - Wemo (Mr Coffee) Coffee Maker [➚](https://www.amazon.com/Mr-Coffee-Optimal-10-Cup-Programmable/dp/B00LUFSSWG)
