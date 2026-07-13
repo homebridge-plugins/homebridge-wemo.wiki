@@ -1,5 +1,5 @@
 <p align="center">
-   <a href="https://github.com/bwp91/homebridge-wemo"><img alt="Homebridge Verified" src="https://user-images.githubusercontent.com/43026681/126868557-d0983348-d124-4247-bea9-7dcc62849cdf.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-wemo"><img alt="Homebridge Verified" src="https://user-images.githubusercontent.com/43026681/126868557-d0983348-d124-4247-bea9-7dcc62849cdf.png" width="600px"></a>
 </p>
 <span align="center">
   
@@ -26,26 +26,26 @@ Homebridge plugin to integrate Wemo devices into HomeKit
 ### Prerequisites
 
 - To use this plugin, you will need to already have:
-  - [Node](https://nodejs.org): latest version of `v16`, `v18` or `v20` - any other major version is not supported.
-  - [Homebridge](https://homebridge.io): `v1.6` - refer to link for more information and installation instructions.
+  - [Node](https://nodejs.org): latest version of `v22` or `v24` - any other major version is not supported.
+  - [Homebridge](https://homebridge.io): `v1.6` or `v2` - refer to link for more information and installation instructions.
   - For the UPnP connection, make sure your Homebridge instance has an allocated IP from the same IP network or VLAN as your Wemo devices. Otherwise, you should disable the UPnP connection to avoid connection errors.
 
 ### Setup
 
-- [Installation](https://github.com/bwp91/homebridge-wemo/wiki/Installation)
-- [Configuration](https://github.com/bwp91/homebridge-wemo/wiki/Configuration)
-- [Beta Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
-- [Node Version](https://github.com/bwp91/homebridge-wemo/wiki/Node-Version)
+- [Installation](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Installation)
+- [Configuration](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Configuration)
+- [Beta Version](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Beta-Version)
+- [Node Version](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Node-Version)
 
 ### Features
 
-- [Supported Devices](https://github.com/bwp91/homebridge-wemo/wiki/Supported-Devices)
+- [Supported Devices](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Supported-Devices)
 
 ### Help/About
 
-- [Common Errors](https://github.com/bwp91/homebridge-wemo/wiki/Common-Errors)
-- [Support Request](https://github.com/bwp91/homebridge-wemo/issues/new/choose)
-- [Changelog](https://github.com/bwp91/homebridge-wemo/blob/latest/CHANGELOG.md)
+- [Common Errors](https://github.com/homebridge-plugins/homebridge-wemo/wiki/Common-Errors)
+- [Support Request](https://github.com/homebridge-plugins/homebridge-wemo/issues/new/choose)
+- [Changelog](https://github.com/homebridge-plugins/homebridge-wemo/blob/latest/CHANGELOG.md)
 - [About Me](https://github.com/sponsors/bwp91)
 
 ### Credits
