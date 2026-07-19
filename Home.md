@@ -1,9 +1,9 @@
 <p align="center">
-   <a href="https://github.com/homebridge-plugins/homebridge-wemo"><img alt="Homebridge Verified" src="https://user-images.githubusercontent.com/43026681/126868557-d0983348-d124-4247-bea9-7dcc62849cdf.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-wemo"><img alt="Homebridge Verified" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-wemo/latest/branding/Homebridge_x_Wemo.png" width="600px"></a>
 </p>
 <span align="center">
-  
-# homebridge-wemo
+
+## homebridge-wemo
 
 Homebridge plugin to integrate Wemo devices into HomeKit
 
@@ -23,11 +23,16 @@ Homebridge plugin to integrate Wemo devices into HomeKit
   - will attempt to control your devices via a local HTTP request
   - will attempt to establish a UPnP connection to your devices to listen for external changes (if disabled, HTTP polling is used)
 
+> [!NOTE]
+> This plugin does not use the Wemo cloud service - it is designed to work entirely on your local network.
+> This means that the plugin should continue to work after the Wemo cloud service is discontinued.
+> See [issue #203](https://github.com/homebridge-plugins/homebridge-wemo/issues/203) for more information.
+
 ### Prerequisites
 
 - To use this plugin, you will need to already have:
   - [Node](https://nodejs.org): latest version of `v22` or `v24` - any other major version is not supported.
-  - [Homebridge](https://homebridge.io): `v1.6` or `v2` - refer to link for more information and installation instructions.
+  - [Homebridge](https://homebridge.io): `v1.6` or above - refer to link for more information and installation instructions.
   - For the UPnP connection, make sure your Homebridge instance has an allocated IP from the same IP network or VLAN as your Wemo devices. Otherwise, you should disable the UPnP connection to avoid connection errors.
 
 ### Setup
