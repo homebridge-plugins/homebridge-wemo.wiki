@@ -23,12 +23,19 @@ Add the following to your configuration file inside the `platforms` array.
 | `mode` | `string` | `auto` | Device Detection |
 | `hideConnectionErrors` | `boolean` | - | Hide Connection Errors |
 | `discoveryInterval` | `number` | - | An interval (in seconds) in which the plugin will broadcast on your network to initally find devices and repair connection errors. Must be 15 or more. |
-| `wemoClient` | `object` | - | Discovery Settings |
 | `pollingInterval` | `number` | - | An interval (in seconds) in which the plugin will request status updates for devices that don't support UPnP or have it manually disabled. Must be 15 or more. |
 | `upnpInterval` | `number` | - | An interval (in seconds) in which the plugin will resubscribe to UPnP notifications. Must be 60 or more. |
 | `disableUPNP` | `boolean` | - | Global disable option for UPnP. HTTP polling will be used instead. This can also be overridden per accessory later in the config. |
 | `disableDeviceLogging` | `boolean` | - | Global logging setting for accessory status changes. If true then accessory status changes will not be logged. This can also be set per accessory later in the config. |
 | `removeByName` | `string` | - | Remove By Name |
+
+## Discovery Settings (`wemoClient`)
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `callback_url` | `string` | - | Override the callback IP and port that is used for UPNP subscriptions. |
+| `listen_interface` | `string` | - | This can be used to specify which network interface to listen on. If blank then by default the server will listen on all interfaces, however, Wemo subscription messages will only be sent to the first non-internal IPv4 address returned by os.networkInterfaces() after being sorted by compatible network which may or may not be what you want. |
+| `port` | `number` | - | This can be used to specify a port to bind to for listening to UPnP events. If blank or 0 then the plugin will listen on any available randomly selected port. |
 
 ## Device Settings
 
