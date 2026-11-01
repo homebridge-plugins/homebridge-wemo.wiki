@@ -4,10 +4,15 @@ Here are some of the common errors you may experience with the plugin and how to
 
 Entries in the log may be displayed as:
 
-* `[Device] reported error and will retry connection within 30s [timeout of 10000ms exceeded].`
-* `[Device] could not update from internal change as timeout of 10000ms exceeded at createError...`
+* `[Device] sending update failed as a connection timeout occurred.`
+* `[Device] sending update failed as a connection timeout occurred (EHOSTUNREACH).`
+* `[Device] http error (will be re-attempted).`
 
-This error can appear when controlling an accessory through HomeKit and Homebridge cannot communicate with the device. Homebridge will continue to log the `awaiting (re)connection` message until the device is found again.
+This error can appear when controlling an accessory through HomeKit and Homebridge cannot communicate with the device. The plugin searches the network again on every discovery run (every 30 seconds by default, set by **Discovery Interval**) until the device is found again.
+
+If a device from a previous start has not been found yet, the log shows:
+
+* `The following devices have still not been initially found: [Device].`
 
 To resolve:
 
@@ -17,7 +22,7 @@ To resolve:
 
 Entries in the log may be displayed as:
 
-* `[Device] reported error and will retry connection within 30s [connect EHOSTUNREACH 192.168.1.2:49153].`
+* `[Device] upnp error (will be re-attempted) [connect EHOSTUNREACH 192.168.1.2:49153].`
 
 This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the device cannot be found. The IP of the device may have changed.
 
@@ -30,14 +35,16 @@ To resolve:
 
 Entries in the log may be displayed as:
 
-* `[Device] reported error and will retry connection within 30s [connect ECONNREFUSED 192.168.1.2:49154].`
+* `[Device] upnp error (will be re-attempted) [connect ECONNREFUSED 192.168.1.2:49154].`
 
 This error can appear when the plugin tries to renew the connection (UPNP subscription) with the device but the necessary port has changed.
 
-* Verify you are using the correct port for each device if your devices are manually configured in the settings
+* If you set a **Manual IP/URL** for the device, check that the IP and port in it are correct
 * Try restarting Homebridge in case the necessary port has changed
 
 ## Numerical Errors
+
+These only appear when **Homebridge Debug Mode** is on (Homebridge UI → Settings → Startup & Environment; a child bridge has its own Debug Mode in its child bridge settings), for example `[urn:Belkin:service:basicevent:1] subscription error, retrying in 10 seconds [412].`
 
 <table>
 <tr><td align="center">400</td><td>UPnP connection not valid with devices in a different subnet to Homebridge</td></tr>
