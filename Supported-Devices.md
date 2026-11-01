@@ -5,7 +5,7 @@ The plugin supports the following Wemo device types. Devices are discovered auto
 | Device | Exposed As | Notes |
 | --- | --- | --- |
 | Wemo Switch / Mini Smart Plug / Outdoor Plug | Outlet | Can be shown as a switch or an air purifier via the plugin settings |
-| Wemo Insight | Outlet | Includes power monitoring (wattage and energy readings visible in the Eve app) |
+| Wemo Insight | Outlet | Includes power monitoring (wattage and energy readings visible in the Eve app). Can be shown as a switch or an air purifier via the plugin settings |
 | Wemo Light Switch | Switch | |
 | Wemo Dimmer | Lightbulb | On/off and brightness |
 
@@ -13,7 +13,7 @@ The plugin supports the following Wemo device types. Devices are discovered auto
 
 The Wemo Maker can be exposed in two ways, chosen in the plugin settings:
 
-- **Switch** (default) - with its sensor optionally shown as a contact sensor
+- **Switch** (default) - with a contact sensor added automatically if a sensor is wired to the Maker
 - **Garage Door Opener** - using the Maker's sensor to report open/closed state
 
 ## Sensors
@@ -25,7 +25,8 @@ The Wemo Maker can be exposed in two ways, chosen in the plugin settings:
 ## Wemo Link and Bulbs
 
 - The Wemo Link hub is supported, exposing its paired LED bulbs individually
-- Bulbs support on/off, brightness and (where the bulb supports it) colour temperature
+- Bulbs support on/off, brightness and (where the bulb supports it) colour temperature with Adaptive Lighting
+- Colour control is also available on bulbs that support it - turn on **Enable Colour Control** in the Wemo Lights section of the plugin settings
 
 ## Wemo-Enabled Appliances
 
@@ -35,11 +36,11 @@ The Wemo Maker can be exposed in two ways, chosen in the plugin settings:
 | Crock-Pot (Wemo-enabled) | Heater (with modes) |
 | Holmes Heater (Wemo-enabled) | Heater |
 | Holmes Humidifier (Wemo-enabled) | Humidifier |
-| Holmes Air Purifier (Wemo-enabled) | Air Purifier (with air quality sensor) |
+| Holmes Air Purifier (Wemo-enabled) | Air Purifier (with air quality sensor and an Ionizer switch) |
 
 ## Show As Options
 
-Outlet-type devices (including the Light Switch) can be shown in HomeKit as an **outlet**, a **switch** or an **air purifier** via the 'Show As' option in the device sections of the plugin settings. Insight power readings are kept where the device provides them.
+Wemo Outlets (Switch, Mini Smart Plug, Outdoor Plug) and Wemo Insights can be shown in HomeKit as an **Outlet (Default)**, a **Switch** or an **Air Purifier** via the 'Show As' option in the Wemo Outlets and Wemo Insights sections of the plugin settings. Insight energy readings are kept in all three. The Wemo Light Switch is always shown as a switch.
 
 ## A note on newer Wemo devices
 
