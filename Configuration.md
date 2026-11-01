@@ -27,6 +27,7 @@ Add the following to your configuration file inside the `platforms` array.
 | `upnpInterval` | `number` | - | An interval (in seconds) in which the plugin will resubscribe to UPnP notifications. Must be 60 or more. |
 | `disableUPNP` | `boolean` | - | Global disable option for UPnP. HTTP polling will be used instead. This can also be overridden per accessory later in the config. |
 | `disableDeviceLogging` | `boolean` | - | Global logging setting for accessory status changes. If true then accessory status changes will not be logged. This can also be set per accessory later in the config. |
+| `disableNotifySourceCheck` | `boolean` | - | By default, a device status notification is only accepted when it comes from the address the device was discovered on. Enable this if your network rewrites addresses (for example Docker bridge networking or NAT) and the log shows notifications being ignored. |
 | `removeByName` | `string` | - | Remove By Name |
 
 ## Discovery Settings (`wemoClient`)
