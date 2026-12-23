@@ -14,7 +14,7 @@ The plugin supports the following Wemo device types. Devices are discovered auto
 The Wemo Maker can be exposed in two ways, chosen in the plugin settings:
 
 - **Switch** (default) - with a contact sensor added automatically if a sensor is wired to the Maker
-- **Garage Door Opener** - using the Maker's sensor to report open/closed state
+- **Garage Door Opener** - using the Maker's sensor to report open/closed state. The Maker must be set to momentary mode in the Wemo app
 
 ## Sensors
 
@@ -33,7 +33,7 @@ The Wemo Maker can be exposed in two ways, chosen in the plugin settings:
 | Device | Exposed As |
 | --- | --- |
 | Mr. Coffee (Wemo-enabled) | Switch |
-| Crock-Pot (Wemo-enabled) | Heater (with modes) |
+| Crock-Pot (Wemo-enabled) | Heater (the temperature slider sets the cooking time in hours, the speed slider sets the mode) |
 | Holmes Heater (Wemo-enabled) | Heater |
 | Holmes Humidifier (Wemo-enabled) | Humidifier |
 | Holmes Air Purifier (Wemo-enabled) | Air Purifier (with air quality sensor and an Ionizer switch) |
